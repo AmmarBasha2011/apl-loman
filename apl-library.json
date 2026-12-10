@@ -3,7 +3,7 @@
  "package": "loman",
  "version": "1.0.0",
  "title": "مكتبة loman للغة APL",
- "description": "مكتبة loman للغة APL. كلمات عربية للغة APL تلف حزمة loman.",
+ "description": "تتبّع حالة الحسابات واعتمادياتها بأسماء عربية: التسلسل وأخطاء الخرائط.",
  "entry": "loman_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
